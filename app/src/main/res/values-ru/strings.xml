@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Городская онлайн библиотека</string>
+    <string name="main_title">Городская онлайн библиотека</string>
+    <string name="main_subtitle">Каталог книг с адаптивными ресурсами интерфейса</string>
+    <string name="selected_book_template">Выбранная книга: %1$s\nАвтор: %2$s\nЖанр: %3$s\nНажмите на эту область, чтобы открыть экран карточки.</string>
+    <string name="resource_summary">Приложение использует локализованные строки, портретный и ландшафтный макеты, стили компонентов, векторную графику, ресурсы для разных плотностей и светлую/темную темы.</string>
+    <string name="open_details">Открыть карточку книги</string>
+    <string name="open_resources">Показать структуру ресурсов</string>
+    <string name="open_google_books">Найти книгу в интернете</string>
+    <string name="no_browser_found">Не найдено приложение браузера</string>
+    <string name="details_screen_title">Карточка книги</string>
+    <string name="details_template">Данные, переданные с предыдущего экрана:\nстрока: %1$s, %2$s\nчисло: %3$d\nлогическое значение: %4$s</string>
+    <string name="book_available">доступна</string>
+    <string name="book_unavailable">временно недоступна</string>
+    <string name="back_to_catalog">Вернуться в каталог</string>
+    <string name="resources_screen_title">Использованные ресурсы</string>
+    <string name="resources_screen_description">На этом экране перечислены папки ресурсов и стили, реализованные для лабораторной работы №5.</string>
+    <string name="library_icon_description">Иконка приложения библиотеки</string>
+    <string name="book_icon_description">Иконка стопки книг</string>
+
+    <string-array name="book_titles">
+        <item>Мастер и Маргарита</item>
+        <item>1984</item>
+        <item>451 градус по Фаренгейту</item>
+        <item>Три товарища</item>
+    </string-array>
+
+    <string-array name="book_authors">
+        <item>Михаил Булгаков</item>
+        <item>Джордж Оруэлл</item>
+        <item>Рэй Брэдбери</item>
+        <item>Эрих Мария Ремарк</item>
+    </string-array>
+
+    <string-array name="book_genres">
+        <item>Роман, сатира</item>
+        <item>Антиутопия</item>
+        <item>Научная фантастика</item>
+        <item>Роман</item>
+    </string-array>
+
+    <string-array name="book_descriptions">
+        <item>Рекомендация городской библиотеки о свободе, любви, ответственности и личном выборе.</item>
+        <item>Классический роман о контроле информации, наблюдении и ценности самостоятельного мышления.</item>
+        <item>История общества, где книги запрещены, а чтение помогает сохранить память и достоинство человека.</item>
+        <item>Роман о дружбе, любви и стремлении сохранить человечность после войны.</item>
+    </string-array>
+
+    <string-array name="resource_checklist">
+        <item>Портретный и горизонтальный макеты главного экрана</item>
+        <item>Русские строковые ресурсы для всего интерфейса</item>
+        <item>Переиспользуемые стили текста, панелей и кнопок</item>
+        <item>Отдельные цвета и фоновые ресурсы для темной темы</item>
+        <item>Векторные и оптимизированные изображения для разных плотностей экрана</item>
+    </string-array>
+</resources>
